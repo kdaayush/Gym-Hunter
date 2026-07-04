@@ -277,7 +277,7 @@ const ProgressCenter = () => {
                       <td className="py-4 px-4">
                         {h.photoUrl ? (
                           <a 
-                            href={`http://localhost:8080${h.photoUrl}`} 
+                            href={`${import.meta.env.VITE_BACKEND_URL || ''}${h.photoUrl}`} 
                             target="_blank" 
                             rel="noreferrer"
                             className="text-hunter-primary hover:underline font-semibold"

@@ -1,0 +1,24 @@
+.git
+.gitignore
+.gradle
+.kotlin
+*.md
+LICENSE
+
+# Build artifacts
+build/
+backend/build/
+frontend/dist/
+frontend/node_modules/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# Environment files with secrets
+.env
+
+# OS files
+.DS_Store
+Thumbs.db
